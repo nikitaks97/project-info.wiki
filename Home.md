@@ -152,5 +152,46 @@ Apply them automatically or after approval
 🔗 https://dev.azure.com/nikitaks997/Terraform/
 
 
+🧪 [GitHub Practice Project](https://dev.azure.com/nikitaks997/github_practice)
+This project demonstrates how to integrate GitHub repositories with Azure DevOps for building CI/CD workflows. It includes two repositories and an active pipeline setup to automate GitHub-based workflows.
 
+📁 Repositories
+1. github_connect
+Contains files like sonar.yml — a SonarQube integration pipeline
+
+Used to test GitHub integration with Azure DevOps Pipelines
+
+Likely linked with a GitHub repo for external source trigger
+
+Notable File:
+sonar.yml: Defines a pipeline to run SonarQube analysis on code pushed from GitHub
+
+2. repo2
+Contains sample files and a pipeline.yml file
+
+Designed to explore how Azure DevOps can run pipelines on GitHub repositories
+
+Notable File:
+pipeline.yml: May define a simple build/test pipeline triggered by GitHub commits or pull requests
+
+🔄 Pipelines
+🔗 View Pipelines
+
+Pipelines exist for running YAML-defined workflows from the above repos
+
+Configured to trigger builds/tests when GitHub repos are updated
+
+Demonstrates real-world CI/CD workflows with code quality checks
+
+🔧 Key Learning Goals
+Azure DevOps <--> GitHub integration
+
+Triggering builds on GitHub events (push, PR)
+
+Running SonarQube analysis on GitHub-hosted code
+
+Testing multi-repo DevOps project structure
+
+🔗 Project URL
+https://dev.azure.com/nikitaks997/github_practice
 
