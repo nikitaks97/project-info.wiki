@@ -119,7 +119,37 @@ Run analysis (SonarQubePrepare, Build, SonarQubeAnalyze, PublishQualityGateResul
 
 Optionally fail build if quality gate fails
 
+🌍 [Terraform Project](https://dev.azure.com/nikitaks997/Terraform/)
+This project demonstrates the use of Terraform for Infrastructure as Code (IaC) in Azure DevOps. It automates the provisioning of cloud infrastructure using version-controlled configuration files.
 
+📂 Repository Overview
+Repo Name: Terraform
+
+Branches Found:
+
+main (primary working branch)
+
+dev (likely used for testing or staging Terraform changes)
+
+⚙️ What It Does
+Uses Terraform scripts to define and provision Azure resources like:
+
+Resource groups
+
+Virtual networks
+
+VMs, storage, etc.
+
+Likely integrates with Azure DevOps Pipelines to:
+
+Initialize Terraform
+
+Plan infrastructure changes
+
+Apply them automatically or after approval
+
+🔗 Project URL
+🔗 https://dev.azure.com/nikitaks997/Terraform/
 
 
 
