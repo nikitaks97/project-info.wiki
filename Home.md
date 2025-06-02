@@ -98,6 +98,27 @@ Can be applied with kubectl apply -f kubernetes_deploy.yml
 
 Used in CI/CD to automate application rollout in Kubernetes environments (e.g., AKS)
 
+📊 sonarqube_pipeline.yml
+🔗 View File
+
+This pipeline is used to integrate SonarQube, a powerful static code analysis tool, into your CI/CD workflow.
+
+What it does:
+Analyzes your source code for bugs, code smells, vulnerabilities, and maintainability
+
+Publishes a report to a connected SonarQube server
+
+Ensures code quality checks are part of your build process
+
+Typical steps in the pipeline:
+Checkout code
+
+Configure SonarQube scanner
+
+Run analysis (SonarQubePrepare, Build, SonarQubeAnalyze, PublishQualityGateResult)
+
+Optionally fail build if quality gate fails
+
 
 
 
