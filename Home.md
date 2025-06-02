@@ -71,7 +71,32 @@ Function: Backend service or demo app.
 The practice_project serves as a hands-on DevOps learning environment where you're experimenting with Git-based source control and Azure DevOps Pipelines. This is a great sandbox project for practicing key concepts in DevOps automation and CI/CD.
 
 
+🔧 practice_project
+A public DevOps learning project showcasing:
 
+✅ Git-based source control
+
+🔄 CI/CD pipeline using Azure Pipelines (View Pipeline)
+
+☸️ Kubernetes deployment via [kubernetes_deploy.yml](https://dev.azure.com/nikitaks997/practice_project/_git/practice_project?path=/kubernetes_deploy.yml)
+
+📂 Highlights:
+Public project — no login required to view code or pipelines
+
+CI/CD Automation — Pipeline builds and tests your code automatically
+
+Kubernetes Ready — Deployments to Kubernetes clusters using YAML
+
+☸️ About kubernetes_deploy.yml
+This file defines a Kubernetes Deployment manifest, which:
+
+Deploys a containerized application to a Kubernetes cluster
+
+Specifies image, replicas, labels, and pod specs
+
+Can be applied with kubectl apply -f kubernetes_deploy.yml
+
+Used in CI/CD to automate application rollout in Kubernetes environments (e.g., AKS)
 
 
 
