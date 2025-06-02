@@ -62,3 +62,19 @@ Function: Backend service or demo app.
 
 **# SOME PRACTICE PROJECTS FROM AZURE DEVOPS AND GITLAB:**
 
+
+ practice_project
+📁 Project Type: Git Repository + CI/CD Pipeline
+🔗 Project URL: https://dev.azure.com/nikitaks997/practice_project
+
+📝 Project Summary
+The practice_project serves as a hands-on DevOps learning environment where you're experimenting with Git-based source control and Azure DevOps Pipelines. This is a great sandbox project for practicing key concepts in DevOps automation and CI/CD.
+
+
+
+
+
+
+
+
+
