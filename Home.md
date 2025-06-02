@@ -195,3 +195,73 @@ Testing multi-repo DevOps project structure
 🔗 Project URL
 https://dev.azure.com/nikitaks997/github_practice
 
+
+
+
+# GITLAB PROJECTS
+
+<html>
+<body>
+<!--StartFragment--><h2 data-start="125" data-end="146">📘 Project Summary</h2>
+<h3 data-start="148" data-end="174">📌 Name: <code data-start="161" data-end="174">spring_test</code></h3>
+<p data-start="176" data-end="369">This repository contains a <strong data-start="203" data-end="230">Spring Boot application</strong> intended for experimentation or learning purposes. It provides a foundational backend Java project setup, likely focused on demonstrating:</p>
+<ul data-start="371" data-end="506">
+<li data-start="371" data-end="409">
+<p data-start="373" data-end="409">REST API structure using Spring Boot</p>
+</li>
+<li data-start="410" data-end="460">
+<p data-start="412" data-end="460">Basic application logic and package organization</p>
+</li>
+<li data-start="461" data-end="506">
+<p data-start="463" data-end="506">Java-based microservice-style project setup</p>
+</li>
+</ul>
+<hr data-start="508" data-end="511">
+<h2 data-start="513" data-end="553">📁 Repository Structure (Main Branch)</h2>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+Path | Description
+-- | --
+src/main/java/ | Core Java source code for the Spring Boot application
+src/main/resources/ | Application resources like application.properties
+pom.xml | Maven configuration file defining dependencies and build setup
+.gitignore | Lists files/folders to be ignored by Git
+README.md | (Currently missing — recommended to add a short project intro here)
+
+<div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
+<hr data-start="1272" data-end="1275">
+<h2 data-start="1277" data-end="1301">🛠️ Technologies Used</h2>
+<ul data-start="1303" data-end="1530">
+<li data-start="1303" data-end="1384">
+<p data-start="1305" data-end="1384"><strong data-start="1305" data-end="1320">Spring Boot</strong> – Java-based framework for building REST APIs and microservices</p>
+</li>
+<li data-start="1385" data-end="1445">
+<p data-start="1387" data-end="1445"><strong data-start="1387" data-end="1396">Maven</strong> – For build automation and dependency management</p>
+</li>
+<li data-start="1446" data-end="1530">
+<p data-start="1448" data-end="1530"><strong data-start="1448" data-end="1460">Java 11+</strong> – (Based on typical Spring Boot setups, unless overridden in pom.xml)</p>
+</li>
+</ul>
+<hr data-start="1532" data-end="1535">
+<h2 data-start="1537" data-end="1564">🚀 Possible Improvements</h2>
+<ol data-start="1566" data-end="1875">
+<li data-start="1566" data-end="1662">
+<p data-start="1569" data-end="1662"><strong data-start="1569" data-end="1588">Add a README.md</strong> – Describe what the app does, how to run it locally, and expected output.</p>
+</li>
+<li data-start="1663" data-end="1753">
+<p data-start="1666" data-end="1753"><strong data-start="1666" data-end="1688">Add .gitlab-ci.yml</strong> – To set up GitLab CI/CD for building/testing/deploying the app.</p>
+</li>
+<li data-start="1754" data-end="1816">
+<p data-start="1757" data-end="1816"><strong data-start="1757" data-end="1787">Add unit/integration tests</strong> – To validate functionality.</p>
+</li>
+<li data-start="1817" data-end="1875">
+<p data-start="1820" data-end="1875"><strong data-start="1820" data-end="1842">Include Dockerfile</strong> – For containerized deployments.</p>
+</li>
+</ol>
+<hr data-start="1877" data-end="1880">
+<h2 data-start="1882" data-end="1900">🔗 Project Link</h2>
+<p data-start="1902" data-end="1987">🔗 <a data-start="1905" data-end="1987" rel="noopener" target="_new" class="" href="https://gitlab.com/nikikkit/spring_test">https://gitlab.com/nikikkit/spring_test</a></p><!--EndFragment-->
+</body>
+</html>
+
+
+
