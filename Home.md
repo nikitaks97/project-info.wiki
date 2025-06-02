@@ -58,3 +58,7 @@ Function: Backend service or demo app.
 [my-maven-repo](https://github.com/nikitaks97/my-maven-repo) – Java Maven project.
 
 [nikitaks97](https://github.com/nikitaks97/nikitaks97) – Possibly a personal config or profile repo.
+
+
+**# SOME PRACTICE PROJECTS FROM AZURE DEVOPS AND GITLAB:**
+
