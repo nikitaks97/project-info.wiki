@@ -1,0 +1,60 @@
+Welcome to the project-info wiki!
+
+🚀 Web & DevOps Projects
+1. [MealPlanner](https://github.com/nikitaks97/MealPlanner)
+Stack: React, Node.js, Express, Docker, GitHub Actions, EC2
+
+DevOps: CI/CD with GitHub Actions, Docker Compose deployment, health checks, SonarQube.
+
+Function: Web app for organizing meals, recipes, and shopping lists.
+
+2. [shopping-website](https://github.com/nikitaks97/shopping-website)
+Stack: .NET 8, SQLite, Docker, AWS EKS
+
+DevOps: GitHub Actions, SonarCloud, Docker Hub, Kubernetes deployment with Prometheus monitoring.
+
+Function: E-commerce platform with end-to-end DevOps automation.
+
+3. [inventoryapp](https://github.com/nikitaks97/inventoryapp)
+Stack: Node.js, Express.js, EJS, Docker, Kubernetes
+
+DevOps: GitHub Actions with testing, SonarCloud gates, automated deployments.
+
+Function: Inventory management system with containerized infrastructure.
+
+4. [healthcare-medicure-app](https://github.com/nikitaks97/healthcare-medicure-app)
+Stack: Java, Spring Boot, Jenkins, Docker, Terraform, Helm, GKE
+
+DevOps: Jenkins pipeline, GKE via Terraform, Helm deployments, Prometheus-Grafana stack.
+
+Function: Hospital management app for doctors and patient scheduling.
+
+5. [VacationDestinations](https://github.com/nikitaks97/VacationDestinations)
+Stack: HTML (static)
+
+DevOps: Likely frontend-only demo or static hosting.
+
+Function: Showcases travel destinations.
+
+6. [BlueberryBlog](https://github.com/nikitaks97/BlueberryBlog)
+Stack: Python (likely Flask or Django)
+
+DevOps: Potential backend deployment or Docker setup.
+
+Function: Personal blogging platform.
+
+7. [nodejs-app](https://github.com/nikitaks97/nodejs-app)
+Stack: Node.js
+
+DevOps: Likely includes containerization or basic CI.
+
+Function: Backend service or demo app.
+
+📦 Other Repositories (Template / Learning)
+[js-code-repo-template-](https://github.com/nikitaks97/js-code-repo-template-) – JavaScript boilerplate.
+
+[my-website-python](https://github.com/nikitaks97/my-website-python) – Basic website using HTML & Python.
+
+[my-maven-repo](https://github.com/nikitaks97/my-maven-repo) – Java Maven project.
+
+[nikitaks97](https://github.com/nikitaks97/nikitaks97) – Possibly a personal config or profile repo.
